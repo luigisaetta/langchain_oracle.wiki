@@ -2,3 +2,4 @@
 
 `conda activate genai2 `  
 
+ `pip install -r requirements.txt  `
